@@ -1,4 +1,8 @@
-# 프로젝트 개요
+# 💁 조원
+* Frontend: 유상진, 이경환
+* Backend: 김예람, 박다혜, 박지훈
+
+# 👉 프로젝트 개요
 * ## 프로젝트 선택배경  <br/>
 > : 학기 초 활발하게 이루어지는 과팅이 시간이 지나면서 관심이 줄어들면서, <br/>
   **학생간의 교류가 적어지게 되는 문제점**을 해결하기 위함.  <br/>
@@ -19,28 +23,39 @@
 📍 학교 근처 맛집 지도,<br/>
 💬 대화 잘하는 법 가이드, <br/>
 💻 채팅 기능 등 다양한 요소 고민 중 <br/>
-### 프론트앤드 기술 스택<br/>
+
+## 기술 스택
+### Frontend
  * 라이브러리: REACT<br/> 
  * 프레임워크: NEXT.JS<br/> 
  * 언어: TypeScript<br/>
  * 스타일링: Styled-components (CSS-in-JS 방식)<br/> 
  * 상태 관리: Recoil<br/> 
  * API 통신: Axios
-### 백앤드
+### Backend
  * 프레임워크: Spring<br/> 
  * 언어: JAVA<br/> 
  * 데이터베이스: MySql, NoSql<br/> 
- * AWS: Docker , Jenkins, RDS, S3<br/> 
+ * AWS: Docker, Jenkins, RDS, S3<br/> 
 
 
 # 개발 일정
-✔️ 목표: 축제 당일 서비스 상용화
+✔️ 목표: 축제 당일 서비스 상용화<br/><br/> 
+1️⃣ 프로젝트 기획 (W01 ~ 03)
 
+2️⃣ Figma 설계 / 회원가입 및 로그인, 닉네임 생성 구현 (W04)
 
+3️⃣ 댓글(게시물) 구현, 매칭 로직 구현 (W05 ~ 07)
 
-✔️ 배포 일정: 축제 이전에 정식 배포 완료
+4️⃣ 코드 리팩토링, 테스트 (W08 ~ 09)
 
+5️⃣ 서버 배포 및 프론트 연동 (W10)
 
+6️⃣ 프로젝트 상용화 (축제! W11)
+
+7️⃣ 마이페이지, 채팅 구현 및 프론트 연동 (W12 ~ 14)
+
+8️⃣ 프로젝트 발표 (W15)
 
 ➕ 마케팅 전략 
 
@@ -95,8 +110,7 @@
 
 ***
 
-# W01~03 : 기획
-[[한모 : 과팅 매칭 서비스] 프로젝트 소개](https://github.com/DevOpsSociety/Hanmo/wiki/%5B%ED%95%9C%EB%AA%A8-:-%EA%B3%BC%ED%8C%85-%EB%A7%A4%EC%B9%AD-%EC%84%9C%EB%B9%84%EC%8A%A4%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+[W01~03 : 프로젝트 기획](https://github.com/DevOpsSociety/Hanmo/wiki/W01~03-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
 
 
 *** 
