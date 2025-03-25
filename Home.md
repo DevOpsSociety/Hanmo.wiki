@@ -125,8 +125,8 @@ https://www.figma.com/design/coLvBC7Iqj5uJgUjZAOUcY/%ED%95%9C%EB%AA%A8?node-id=0
 ![image](https://github.com/user-attachments/assets/acbfb164-cb4f-4808-b2c3-045038c688e6)
 
 
-** 메인컬러 ** : #04447c
-서브컬러 : #203546 / #135fa0 / #5095d2 / #9eccf3 / #203546 / #000000
+** 메인컬러 ** : #04447c <br />
+서브컬러 : #203546 / #135fa0 / #5095d2 / #9eccf3 / #203546 / #000000 <br />
 @ 한세대학교 주 색상을 활용했습니다.
 ![image](https://github.com/user-attachments/assets/e9afdb2a-9f44-42cb-81ba-9dd7a254a0d2)
 
