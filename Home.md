@@ -117,6 +117,22 @@
 
 # Figma (화면 설계)
 https://www.figma.com/design/coLvBC7Iqj5uJgUjZAOUcY/%ED%95%9C%EB%AA%A8?node-id=0-1&p=f&t=9r375kUlWQvtUMaY-0
+![image](https://github.com/user-attachments/assets/6e022090-84db-44c2-bfa2-5e1699de90df)
+![image](https://github.com/user-attachments/assets/69fc90ec-abf0-46fd-9bd7-f3950a25ce83)
+![image](https://github.com/user-attachments/assets/37b5c6b7-d6df-4d54-bbe2-ead14c85d858)
+
+** 폰트 ** : yoon 초록우산어린이 만세, NEXON Lv1 (무료폰트)
+![image](https://github.com/user-attachments/assets/acbfb164-cb4f-4808-b2c3-045038c688e6)
+
+
+** 메인컬러 ** : #04447c
+서브컬러 : #203546 / #135fa0 / #5095d2 / #9eccf3 / #203546 / #000000
+@ 한세대학교 주 색상을 활용했습니다.
+![image](https://github.com/user-attachments/assets/e9afdb2a-9f44-42cb-81ba-9dd7a254a0d2)
+
+
+
+
 
 # WBS (일정 계획)
 <img width="1017" alt="image" src="https://github.com/user-attachments/assets/5b6a014c-f3ca-4166-b916-5b4ee2111040" />
