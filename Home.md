@@ -66,86 +66,8 @@
 🎊 축제를 더 즐겁게! 새로운 친구를 만들고 싶은 모든 학생을 위한 서비스! 🚀
 
 
-# 주요 흐름
-
-1. **첫 화면**
-    - "한모 : 한세에서 모여요 :)"라는 메시지와 하트 애니메이션.
-    - 매칭 확인 / 회원가입 이동 가능
-    - **다음** 버튼을 클릭하면 다음 단계로 이동.
-
-2. **전화번호 인증 (본인 인증)**
-    - 전화번호를 입력받고, sms 본인 인증을 통해 **일련번호** 발급.
-    - **본인 인증**을 완료한 후 다음 단계로 이동.
-
-3. **정보 입력 (MBTI, 성별, 학과, 나이, 인스타그램 ID)**
-    - 사용자가 MBTI 유형, 성별, 학과, 나이, 인스타그램 ID 등을 입력.
-    - **다음** 버튼을 클릭하여 랜덤 별명 생성 페이지로 이동.
-
-4. **학부와 별명 (랜덤 별명) 생성**
-    - 세 번째 페이지에서 입력한 학과를 바탕으로 별명(예: "컴퓨터공학과” + “수줍은” + “하마") 생성.
-    - 별명은 최대 한 번 다시 생성 가능.
-
-5. **메인 페이지 ⇒ 매칭하기 or 게시판 가기**
-
-6. **매칭하기** 
-    - 사용자가 **매칭 시작** 버튼 클릭.
-    - 매칭 그룹이 생성되며, 1/4로 유저가 한 명씩 매칭 그룹에 배정.
-    - 같은학과 or 다른학과 포함 고를 수 있으면 좋을듯?
-    - 1:1은 동성끼리 (학과 구분 X), 2:2는 이성끼리 (동성은 같은 학과 O)
-    - 남자 2명, 여자 2명씩 차면 새로운 그룹 생성.
-    - **매칭 완료된 유저**는 `매칭유저` 테이블에 저장되고, `status` 값은 "매칭 완료"로 변경.
-
-7. **매칭 완료** 
-    - 매칭 완료된 4명의 **닉네임과 인스타그램 ID**를 사용자에게 보여줌
-    - 메시지: "매칭 완료되었습니다. 상단에 기재된 사람은 30분 내로 인스타 DM방을 만들어주세요."
-
-8. **게시판**
-    - 개발자에게 한 마디, 과팅 리뷰 등 자유롭게 작성
-    - **페이지네이션 또는 무한 스크롤**로 구현 예정
-    - 글자 제한(말풍선 크기 조정)
-
-# ERD 설계
-
-![image](https://github.com/user-attachments/assets/478bb98d-5a3a-4ae1-a21d-6ca9b13f7fd0)
-
 ***
 
 [W01~03 : 프로젝트 기획](https://github.com/DevOpsSociety/Hanmo/wiki/W01~03-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
-
-
-*** 
-
-# Figma (화면 설계)
-**피그마 주소:** https://www.figma.com/design/coLvBC7Iqj5uJgUjZAOUcY/%ED%95%9C%EB%AA%A8?node-id=0-1&p=f&t=9r375kUlWQvtUMaY-0 <br /><br /><br />
-![image](https://github.com/user-attachments/assets/6e022090-84db-44c2-bfa2-5e1699de90df)
-![image](https://github.com/user-attachments/assets/69fc90ec-abf0-46fd-9bd7-f3950a25ce83)
-![image](https://github.com/user-attachments/assets/37b5c6b7-d6df-4d54-bbe2-ead14c85d858)
-
-**폰트** : yoon 초록우산어린이 만세, NEXON Lv1 (무료폰트)
-![image](https://github.com/user-attachments/assets/acbfb164-cb4f-4808-b2c3-045038c688e6) <br />
-
-
-**메인컬러** : #04447c <br />
-서브컬러 : #203546 / #135fa0 / #5095d2 / #9eccf3 / #203546 / #000000 <br />
-* 한세대학교 주 색상을 활용했습니다.
-![image](https://github.com/user-attachments/assets/e9afdb2a-9f44-42cb-81ba-9dd7a254a0d2) <br />
-
-
-**대표캐릭터** : (이름미정) <br />
-컨셉: 두부 <br />
-⬇️초안 <br />
-![image](https://github.com/user-attachments/assets/b13186dd-9af7-4692-a0b3-b833bc24ee37) <br />
-변경된 이유 : 너무 단순하게 느껴져 좀 더 개성과 디테일을 추가하여 성의있게 보이도록 수정 <br />
-
-⬇️수정된 캐릭터 변경안 <br />
-![image](https://github.com/user-attachments/assets/a73cd150-2df0-4222-9428-798bcb1e04f3) <br />
-* **'두부'**컨셉에 더욱 부합하도록 캐릭터를 변경하였으며, **다양한 표정을 추가**하여 활용할 예정입니다. <br />
-* 캐릭터의 **색상**과 **디테일요소**는 아직 수정중에 있습니다. <br />
-
-# 서버 아키텍처 초안
-![image](https://github.com/user-attachments/assets/3631abd6-e90d-4371-acb3-54e1d1b5fe70)
-
-# WBS (일정 계획)
-<img width="1017" alt="image" src="https://github.com/user-attachments/assets/5b6a014c-f3ca-4166-b916-5b4ee2111040" />
 
 
