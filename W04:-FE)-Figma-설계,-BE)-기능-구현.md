@@ -66,7 +66,7 @@
 * deletePost() 게시글 삭제
 
 # 매칭 기능 구현
-✅ 매칭 서비스는 1:1 및 2:2 매칭을 지원하며, Redis를 활용한 대기열 관리와 DB 저장을 통해 매칭을 진행함
+✅ 매칭 서비스는 동성 1:1 및 이성 2:2 매칭을 지원하며, Redis를 활용한 대기열 관리와 DB 저장을 통해 매칭을 진행함
 <br><br>
 
 1️⃣ 매칭 대기 등록<br>
@@ -87,7 +87,7 @@ Redis에서 매칭 조건을 충족하는 유저들을 조회하고, 매칭 그�
 
 * matchSameGenderOneToOne(): 동성 1:1 매칭
 
-* matchOppositeGenderTwoToTwo(): 이성 간 2:2 매칭
+* matchOppositeGenderTwoToTwo(): 이성 간 2:2 매칭 
 <br>
 
 4️⃣ 매칭 완료 처리<br>
@@ -103,7 +103,13 @@ Redis에서 매칭 조건을 충족하는 유저들을 조회하고, 매칭 그�
 
 <br>
 
-관련 Repository
+☑️ 관련 Repository
 * RedisWaitingRepository: Redis 대기열 관리
 
 * MatchingGroupRepository, MatchingGroupCustomRepository: query dsl을 통해 조건에 맞춰 매칭 그룹 DB 관리
+
+<br>
+
+☑️ 추가 보완 사항
+* 이성 2:2 매칭 시, 동성끼리는 같은 학과 가능 + 이성끼리는 다른 학과
+* 학과 고려해서 로직을 짤 것!
