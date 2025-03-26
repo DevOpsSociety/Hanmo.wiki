@@ -1,4 +1,29 @@
 # Figma 설계
+**피그마 주소:** https://www.figma.com/design/coLvBC7Iqj5uJgUjZAOUcY/%ED%95%9C%EB%AA%A8?node-id=0-1&p=f&t=9r375kUlWQvtUMaY-0 <br /><br /><br />
+![image](https://github.com/user-attachments/assets/6e022090-84db-44c2-bfa2-5e1699de90df)
+![image](https://github.com/user-attachments/assets/69fc90ec-abf0-46fd-9bd7-f3950a25ce83)
+![image](https://github.com/user-attachments/assets/37b5c6b7-d6df-4d54-bbe2-ead14c85d858)
+
+**폰트** : yoon 초록우산어린이 만세, NEXON Lv1 (무료폰트)
+![image](https://github.com/user-attachments/assets/acbfb164-cb4f-4808-b2c3-045038c688e6) <br />
+
+
+**메인컬러** : #04447c <br />
+서브컬러 : #203546 / #135fa0 / #5095d2 / #9eccf3 / #203546 / #000000 <br />
+* 한세대학교 주 색상을 활용했습니다.
+![image](https://github.com/user-attachments/assets/e9afdb2a-9f44-42cb-81ba-9dd7a254a0d2) <br />
+
+
+**대표캐릭터** : (이름미정) <br />
+컨셉: 두부 <br />
+⬇️초안 <br />
+![image](https://github.com/user-attachments/assets/b13186dd-9af7-4692-a0b3-b833bc24ee37) <br />
+변경된 이유 : 너무 단순하게 느껴져 좀 더 개성과 디테일을 추가하여 성의있게 보이도록 수정 <br />
+
+⬇️수정된 캐릭터 변경안 <br />
+![image](https://github.com/user-attachments/assets/a73cd150-2df0-4222-9428-798bcb1e04f3) <br />
+* **'두부'**컨셉에 더욱 부합하도록 캐릭터를 변경하였으며, **다양한 표정을 추가**하여 활용할 예정입니다. <br />
+* 캐릭터의 **색상**과 **디테일요소**는 아직 수정중에 있습니다. <br />
 
 # 회원가입 기능 구현
 
