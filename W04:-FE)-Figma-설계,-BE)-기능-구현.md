@@ -42,9 +42,55 @@
 ## Server구성도 초안
 ![image](https://github.com/user-attachments/assets/baee50db-7995-4a7f-ac4c-e6fb01a97572)
 
+## 1. 회원가입 기능
+
+- **SMS 인증 검증 (RedisSmsRepository)**
+  - 클라이언트가 입력한 전화번호와 SMS 인증 코드를 확인
+  - Redis에 저장된 **인증 플래그**를 통해 SMS 인증 완료 여부를 검증
+    - 인증 플래그는 `PREFIX_SMS_KEY`와 `VERIFIED_SUFFIX`를 사용하여 관리
+
+- **사용자 등록 및 닉네임 설정**
+  - 요청 DTO를 기반으로 `UserEntity` 생성
+  - 중복 없는 랜덤 닉네임을 부여
+  - **유효한 임시 토큰이 있는 경우에만** 회원가입 시 닉네임 1회 변경 가능
+
+- **임시 토큰 발급 및 저장 (RedisTempRepository)**
+  - UUID를 사용하여 임시 토큰(TempToken) 생성
+  - 생성된 임시 토큰을 전화번호와 매핑하여 Redis에 저장
+    - 저장 시, `TEMP_TOKEN_PREFIX`와 `TEMP_TOKEN_LOOKUP_PREFIX`를 사용
+    - TTL은 5분으로 설정
+
+- **최종 처리**
+  - SMS 인증 완료 후, RedisSmsRepository를 통해 인증 플래그 삭제
+  - 사용자 정보를 데이터베이스에 저장
+  - 임시 토큰을 포함한 응답 DTO를 클라이언트에게 반환
+    - 응답 시, 임시 토큰은 응답 헤더나 응답 본문에 포함 가능
+
+## 2. 로그인 / 회원 삭제 기능
+
+- **간편 로그인 (전화번호 + 학번 제공)**
+  - 클라이언트가 전화번호와 학번을 함께 제출하면 간편 로그인 진행
+  - 로그인 성공 시, 로그인 토큰을 발급 (TTL 1시간)
+    - 로그인 토큰도 Redis나 JWT 등으로 관리할 수 있음
+
+- **회원 삭제 (전화번호만 제공)**
+  - 클라이언트가 전화번호만 제출하는 경우, 해당 전화번호를 가진 회원 계정을 삭제
+  - 회원 삭제 시, 해당 사용자가 작성한 게시글 등 관련 데이터도 함께 삭제 처리
 
 
-# 회원가입 기능 구현
+## Redis 활용 정리
+
+- **RedisSmsRepository**
+  - SMS 인증 코드 생성: `SMS_CODE_PREFIX + code` 키 사용, TTL 5분
+  - SMS 인증 플래그 관리: `PREFIX_SMS_KEY`와 `VERIFIED_SUFFIX` 사용, TTL 5분
+  - 인증 완료 후, 인증 플래그 삭제
+
+- **RedisTempRepository**
+  - 임시 토큰(TempToken) 관리
+  - 전화번호와 임시 토큰을 매핑하여 저장
+    - 전화번호 키: `TEMP_TOKEN_PREFIX + phoneNumber`
+    - 토큰 조회 키: `TEMP_TOKEN_LOOKUP_PREFIX + token`
+  - TTL은 5분으로 설정
 
 # 댓글(게시물) 기능 구현
 댓글 기능은 개발자에게 한 마디, 과팅 리뷰 등 자유롭게 작성하는 서비스 이다.
