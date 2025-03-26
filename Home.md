@@ -142,6 +142,8 @@
 * **'두부'**컨셉에 더욱 부합하도록 캐릭터를 변경하였으며, **다양한 표정을 추가**하여 활용할 예정입니다. <br />
 * 캐릭터의 **색상**과 **디테일요소**는 아직 수정중에 있습니다. <br />
 
+# 서버 아키텍처 초안
+![image](https://github.com/user-attachments/assets/3631abd6-e90d-4371-acb3-54e1d1b5fe70)
 
 # WBS (일정 계획)
 <img width="1017" alt="image" src="https://github.com/user-attachments/assets/5b6a014c-f3ca-4166-b916-5b4ee2111040" />
