@@ -66,8 +66,9 @@
 🎊 축제를 더 즐겁게! 새로운 친구를 만들고 싶은 모든 학생을 위한 서비스! 🚀
 
 
-***
+
+## 주 차별 개발 현황
 
 [W01~03 : 프로젝트 기획](https://github.com/DevOpsSociety/Hanmo/wiki/W01~03-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
 
-
+[W04: FE) Figma 설계, BE) 기능 구현](https://github.com/DevOpsSociety/Hanmo/wiki/W04:-FE)
