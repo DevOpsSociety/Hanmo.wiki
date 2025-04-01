@@ -8,3 +8,13 @@
 ![image](https://github.com/user-attachments/assets/3f9d9fb5-7c98-4c92-a244-600acb229e48)
 * 모든 페이지에 유효성 검사를 적용하여 유효 값이 아닌 경우 경고 알림 표시
 * Toast 기능을 통해 화면 하단에 버튼을 클릭 시, 진행 결과 표시
+
+# 랜딩페이지, 메인페이지, 매칭선택페이지, 별명 생성 페이지 
+![image](https://github.com/user-attachments/assets/dd263b20-9c1c-4e01-87bc-a68bb75bdbbe)
+* temptoken을 헤더에 포함하여 인증된 사용자만 API를 호출할 수 있도록 처리
+* 프로필 조회 api 활용하여 사용자 닉네임 호출
+* 별명 변경 api 활용하여 사용자 닉네임 변경 (변경 후 바로 화면에 반영 안되는 오류가 있어 수정중입니다.) 
+
+# 시연 영상
+
+
