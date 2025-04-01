@@ -1,8 +1,8 @@
 # 프론트 임시 배포 주소
-[hanmo-front](vercel 주소)
+* [프론트 임시 배포 vercel 주소](https://hanmo-front-git-lee-leegyeonghwans-projects.vercel.app/landing)
 
 # 백엔드 swagger 주소
-[hanmo-swagger](https://hanmo.store/api/swagger-ui/index.html#/)
+* [hanmo-swagger](https://hanmo.store/api/swagger-ui/index.html#/)
 
 # 회원가입, 로그인, 회원탈퇴
 ![image](https://github.com/user-attachments/assets/3f9d9fb5-7c98-4c92-a244-600acb229e48)
