@@ -55,3 +55,31 @@
 
 
 타입에 맞게 추가하여 에러 해결!! 👍
+
+# Nginx, Proxy, WebHook Option (BE
+
+## 1. SSL 인증서 및 Nginx 설정
+- ZeroSSL을 이용해 SSL 인증서를 발급받아 HTTPS 연결을 구성
+- Nginx를 리버스 프록시로 설정하여 외부 요청을 내부의 Jenkins 서버로 전달
+
+## 2. Jenkins Pipeline 및 Generic Webhook Trigger 설정
+- Jenkins에 Generic Webhook Trigger 플러그인을 설치하여 GitHub의 푸시 이벤트 시 자동 빌드가 트리거되도록 구성
+- Pipeline은 저장소 클론, Docker 이미지 빌드, 기존 컨테이너 제거 후 새 컨테이너 실행 등의 단계를 포함
+
+## 3. GitHub Webhook 및 API 인증 구성
+- GitHub 저장소의 Webhook을 설정하여 푸시 이벤트 발생 시 JSON Payload가 Jenkins로 전달되도록 구성
+- Jenkins 사용자 ID와 API 토큰을 포함한 인증 정보를 Webhook URL에 삽입하여 401 인증 오류 문제 해결
+
+## 4. 자동 배포
+- 코드 푸시 시 Jenkins Pipeline이 자동으로 실행되어 Docker를 통해 최신 이미지로 서버가 업데이트됨
+
+## 5. 매칭 서비스 및 부가 기능 구현 완료
+- 매칭 서비스의 주요 기능이 거의 완성됨 (매칭, 메시지, 한마디, 댓글 기능 등 포함)
+- 개발자에게 한마디 및 댓글 기능도 모두 구현되어 완료된 상태
+
+## 6. 이후 개발 계획
+- 채팅 기능 추가
+- 사용자 신고 기능 구현
+- 어드민 페이지 개발
+- 과팅 및 친구 만나기 후, 만남 장소 근처의 밥집 및 술집 추천 기능 개발
+
