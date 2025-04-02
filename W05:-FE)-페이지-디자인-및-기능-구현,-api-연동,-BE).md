@@ -22,5 +22,36 @@
 
 
 # 시연 영상
+* 직접 보여드릴게요 😁
+
+***
+
+## 매칭 기능 구현 중 에러 발생
 
 
+<img width="1353" alt="image" src="https://github.com/user-attachments/assets/8635d428-3e31-4efb-ac0d-4f965488a466" />
+
+**🚨 RedisWaitingRepository가 Bean으로 등록되지 않는 에러 발생 ‼️**<br><br>
+
+[RedisWaitingRepository Class] <br>
+
+    private final RedisTemplate<String, UserEntity> redisTemplate;
+
+
+
+[RedisWaitingRepository Class]
+
+    public RedisTemplate<String, Object> redisTemplate(RedisConnectionFactory 
+    connectionFactory) {
+         // 코드
+       }
+
+**=> 타입 불일치 문제!** <br>
+
+    public RedisTemplate<String, UserEntity> 
+    redisUserTemplate(RedisConnectionFactory connectionFactory) {
+        // 코드
+      }
+
+
+타입에 맞게 추가하여 에러 해결!! 👍
