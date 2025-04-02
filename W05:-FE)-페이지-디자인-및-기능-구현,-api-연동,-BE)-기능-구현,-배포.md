@@ -27,6 +27,10 @@
 
 # 시연 영상
 
+
+https://github.com/user-attachments/assets/6293d86b-450c-46a5-8c46-85df926cfa03
+
+
 ![image](https://github.com/user-attachments/assets/2a7137f8-a054-456f-9268-1be7c6775683)
 
 ***
