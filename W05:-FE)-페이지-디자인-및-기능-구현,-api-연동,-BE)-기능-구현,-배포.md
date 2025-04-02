@@ -1,3 +1,7 @@
+# 개발 진행 상황 (04/02 기준)
+<img width="788" alt="image" src="https://github.com/user-attachments/assets/3108f83a-ed2a-435c-8257-689b8fcdb2ce" />
+
+
 # 프론트 임시 배포 주소
 * [프론트 임시 배포 vercel 주소](https://hanmo-front-git-lee-leegyeonghwans-projects.vercel.app/landing)
 
