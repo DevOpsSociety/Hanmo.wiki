@@ -9,8 +9,6 @@
 * 모든 페이지에 유효성 검사를 적용하여 유효 값이 아닌 경우 경고 알림 표시
 * Toast 기능을 통해 화면 하단에 버튼을 클릭 시, 진행 결과 표시
 
-![image](https://github.com/user-attachments/assets/2a7137f8-a054-456f-9268-1be7c6775683)
-
 # 랜딩페이지, 메인페이지, 매칭선택페이지, 별명 생성 페이지 
 ![image](https://github.com/user-attachments/assets/dd263b20-9c1c-4e01-87bc-a68bb75bdbbe)
 * temptoken을 헤더에 포함하여 인증된 사용자만 API를 호출할 수 있도록 처리
@@ -24,7 +22,8 @@
 
 
 # 시연 영상
-* 직접 보여드릴게요 😁
+
+![image](https://github.com/user-attachments/assets/2a7137f8-a054-456f-9268-1be7c6775683)
 
 ***
 
