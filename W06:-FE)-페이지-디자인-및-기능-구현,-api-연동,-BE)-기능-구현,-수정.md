@@ -31,3 +31,6 @@
   - 대신, `nickname_changed`라는 Boolean 타입의 컬럼을 추가하여
     - 0과 1로 상태를 관리합니다.
     - 상태가 1(변경 완료)인 경우에는 닉네임을 다시 변경할 수 없도록 처리하였습니다.
+
+## 서버 구성도 
+![image](https://github.com/user-attachments/assets/83e7dcdb-3fab-4f88-b0a1-697e0d268cf1)
