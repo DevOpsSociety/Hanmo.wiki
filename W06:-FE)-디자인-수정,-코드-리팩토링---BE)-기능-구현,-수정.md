@@ -11,6 +11,9 @@
 ![image](https://github.com/user-attachments/assets/1afb17f6-8209-4b8e-889c-896d4d4e4f90)
 
 ## 2. 로그인 페이지 애니메이션 일부 적용
+- Framer-Motion 일부 적용
+
+https://github.com/user-attachments/assets/d19dc90a-5c63-4543-8d0d-48de7197fa5e
 
 
 
@@ -21,6 +24,7 @@
 - 스타일링 라이브러리 : `Tainwind css`
 - 유효성 검증 라이브러리 : `react-hook-form + zod` 
 - UI 피드백 라이브러리 : `Toaster`
+- 애니메이션 라이브러리 : `Framer-Motion`
 
 
 
