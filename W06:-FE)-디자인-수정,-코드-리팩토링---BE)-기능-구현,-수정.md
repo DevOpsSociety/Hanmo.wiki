@@ -72,6 +72,9 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 - 개발자에게 한마디 페이지
 - ?????
 
+### 5.4 코드 주석 추가
+- 작성된 코드가 어떤 역할을 하는 코드인지 한눈에 알아볼 수 있도록 간략한 설명 주석 추가 예정
+
 
 
 
