@@ -1,3 +1,8 @@
+# 6주차 WBS
+
+<img src="https://github.com/user-attachments/assets/fd80179f-b28d-402c-ae36-e0e52278ce57" width="90%"> 
+
+
 # FE) 6주차 활동 사항
 
 ## 1. 전반적으로 중복되는 코드 분리 
