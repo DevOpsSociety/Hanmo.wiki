@@ -91,5 +91,49 @@ https://github.com/user-attachments/assets/d19dc90a-5c63-4543-8d0d-48de7197fa5e
     - 0과 1로 상태를 관리합니다.
     - 상태가 1(변경 완료)인 경우에는 닉네임을 다시 변경할 수 없도록 처리하였습니다.
 
+---
+
+# W05: Nginx-SSL 설명 보충
+
+### 1. 도메인 구매 (가비아)
+- 가비아에서 원하는 도메인 **`hanmo.store`**를 구매합니다.
+
+
+### 2. 도메인 등록 및 DNS 관리 (라우터 & Route 53)
+- 구매한 도메인을 **라우터에 등록**하여 AWS **Route 53**에서 관리할 수 있도록 설정합니다.
+- Route 53에서 해당 도메인의 **NS(네임서버) 레코드** 등 **DNS 레코드**를 관리합니다.
+<img src ="https://github.com/user-attachments/assets/cea4a2b1-d395-42ad-a371-4fb5c56a13d0" width="80%">
+
+
+
+### 3. SSL 인증서 발급 (ZeroSSL)
+- [ZeroSSL](https://zerossl.com)에 접속해 도메인 인증서를 요청합니다.
+- 인증 방식으로 **DNS 인증**을 선택합니다.
+- ZeroSSL이 제공하는 **DNS 레코드**를 **Route 53**(또는 가비아 DNS 관리 도구)에 추가합니다.
+- DNS 레코드가 전파되면, ZeroSSL이 도메인 소유권을 확인하고 **SSL 인증서를 발급**합니다.
+
+<img src="https://github.com/user-attachments/assets/3f46c9d9-b561-4ab2-a6cb-dae2b85077d6" width="70%">
+
+
+
+### 4. Nginx 컨테이너 구성 (Docker)
+- **Docker 환경**에서 **Nginx 컨테이너**를 실행합니다.
+- `nginx.conf` 또는 별도 사이트 설정 파일에서 다음을 설정합니다:
+  - **서버 블록 설정**: 도메인을 지정하고, **HTTP(80)** 및 **HTTPS(443)** 포트 설정
+  - **SSL 인증서 적용**: 발급받은 **인증서(.crt)** 와 **개인키(.key)** 파일 경로 지정
+  - 필요 시 **HTTP → HTTPS 리다이렉트** 설정
+<img src="https://github.com/user-attachments/assets/cf30d0d7-8d49-4b19-b77e-3f2b5435bf3b" width ="70%">
+
+
+
+### 5. 설정 적용 및 테스트
+- Nginx 설정 적용:
+  - 컨테이너 내에서 Nginx를 **재시작**하거나 설정을 **reload**합니다.
+- 브라우저 또는 HTTP 클라이언트를 통해 도메인(예: `https://hanmo.store`) 접속 테스트
+- HTTPS 연결이 정상 작동하는지 확인합니다.
+
+## Nginx, SSL 구성 
+<img src="https://github.com/user-attachments/assets/a949e646-112f-460b-a158-881891b004a4" width="50%">
+
 ## 서버 구성도 
-![image](https://github.com/user-attachments/assets/83e7dcdb-3fab-4f88-b0a1-697e0d268cf1)
+<img src="https://github.com/user-attachments/assets/83e7dcdb-3fab-4f88-b0a1-697e0d268cf1" width="70%">
