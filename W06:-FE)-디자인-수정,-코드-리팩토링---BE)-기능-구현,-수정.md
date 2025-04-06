@@ -15,10 +15,19 @@
 ### 1.1 재사용성을 고려하지 않은 코드 분리
 - 지난 주까지 기능 실행에 목적을 두고 개발을 진행하여 중복되는 코드 다수 존재.
 - 유지보수 및 재사용성을 위해 중복되는 코드를 분리.
+- 중복되는 스타일 속성, 여러 페이지에서 공통적으로 사용되는 에러 메시지 컴포넌트화
 
 ![image](https://github.com/user-attachments/assets/8cfcd115-1235-4629-99a3-8d9b53496aa7)
 
 ![image](https://github.com/user-attachments/assets/1afb17f6-8209-4b8e-889c-896d4d4e4f90)
+
+- 하나의 코드 파일에 중복되는 로직과 여러 파일에서 공통적으로 적용되는 컴포넌트를 분리하여 코드의 가독성이 향상.
+- 회원가입 페이지의 경우, 전체 코드의 약 20% 감소.
+
+![스크린샷 2025-04-06 231930](https://github.com/user-attachments/assets/91d11359-2aa2-469f-bbad-389b76035736)
+
+![스크린샷 2025-04-06 231935](https://github.com/user-attachments/assets/53270ed1-81b0-4a2a-a678-f41b3a1c0ff9)
+
 
 ## 2. 로그인 페이지 애니메이션 일부 적용
 - Framer-Motion 일부 적용 (카카오, 토스 등 사용)
