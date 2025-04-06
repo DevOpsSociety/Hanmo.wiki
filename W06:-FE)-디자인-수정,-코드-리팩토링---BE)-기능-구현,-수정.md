@@ -45,24 +45,28 @@ https://github.com/user-attachments/assets/d19dc90a-5c63-4543-8d0d-48de7197fa5e
 - UI 피드백 라이브러리 : `Toaster`
 - 애니메이션 라이브러리 : `Framer-Motion`
 
+## 4. 디자인 일부 수정
+
+https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 
-## 4. 다음 주까지 계획
 
-### 4.1 전역 상태 관리 라이브러리 교체?
+## 5. 다음 주까지 계획
+
+### 5.1 전역 상태 관리 라이브러리 교체?
 - `Redux` -> `Zustand`
 - 현재 `Redux` 를 사용한 이유는 가장 많이 사용되고 관련 자료를 찾기 쉽다는 이유로 선택.
 - 하지만 `Redux` 는 규모가 큰 프로젝트에 적합하고 초기 설정이나 진입 장벽이 높다는 단점 존재.
 - `Zustand` 라이브러리는 사용하기 간편하고 프로젝트 성능에 미치는 영향이 매우 낮음.
 - 토스, 당근마켓, 뱅크샐러드, 네이버 등 큰 기업에서도 Zustand 사용 중.
 
-### 4.2 React-query (TanStack Query) 도입?
+### 5.2 React-query (TanStack Query) 도입?
 - 서버와 통신하여 관리가 되는 데이터를 관리하는 도구
 - 로딩, 에러, 데이터 상태를 다 가지고 있어 별도로 상태 관리가 필요 X
 - `REST API` 에 적합
 - 클라이언트 상태 관리는 `Zustand`, 서버 데이터 상태 관리는 `React-Query` 로 분리하여 관리
 
-### 4.3 다른 페이지 퍼블리싱 시작
+### 5.3 다른 페이지 퍼블리싱 시작
 - 매칭 중 페이지
 - 매칭 결과 페이지
 - 개발자에게 한마디 페이지
