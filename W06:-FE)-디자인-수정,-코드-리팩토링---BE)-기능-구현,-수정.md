@@ -93,6 +93,8 @@ https://github.com/user-attachments/assets/d19dc90a-5c63-4543-8d0d-48de7197fa5e
 - **수정 후:** `컴공`
 - **변경 이유:** 닉네임 길이가 너무 길어 줄바꿈 되는 문제를 해결하기 위해 줄임말을 사용하게 되었습니다.
 
+<img src="https://github.com/user-attachments/assets/e67a900f-d2a5-4ae5-a67e-19426734d9c6" width ="50%">
+
 ### 2.3 닉네임 변경 기능 개선
 - **문제점:** 닉네임 변경 시 임시 토큰을 바로 삭제하면, 다음 페이지에서 닉네임을 불러올 수 없는 문제가 발생하였습니다.
 - **대응 조치:**
