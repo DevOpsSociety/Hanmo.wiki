@@ -119,9 +119,62 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
     - 0과 1로 상태를 관리합니다.
     - 상태가 1(변경 완료)인 경우에는 닉네임을 다시 변경할 수 없도록 처리하였습니다.
 
+
+### 2.4 매칭 기능 코드 구조 개선 및 리팩토링 
+* RedisUserDTO 클래스 생성
+
+**⬇️ 기존 코드 ⬇️**
+
+
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/2899fe22-2d08-4f31-9df0-06273eb04988" />
+<br><br>
+
+* UserEntity가 여러 계층에 노출됨 (Controller, Service, Redis)
+* 컨트롤러와 서비스는 같은 애플리케이션의 내부 계층이기 때문에 Entity를 그대로 넘겨도 문제 없이 작동하긴 함
+* UserEntity의 구조를 바꿔야 할 일이 생기면 전체 흐름에 영향을 줌 (Controller, Service, Redis 등 다 수정해야 함)
+
+<br><br>
+**⬇️ 변경된 코드 ⬇️**
+
+
+<img width="852" alt="image" src="https://github.com/user-attachments/assets/8bb3da68-0080-413c-87d0-28276c0b0f3f" />
+<br><br>
+
+* 사용자 인증은 UserEntity로 처리 
+* 매칭 로직은 DTO(RedisUserDto)로 처리 (Redis 저장, 매칭 대기 등은 Entity에 종속되지 않게!)
+* ✅ Entity와 비즈니스 로직의 결합을 최소화, 서비스 계층의 책임을 분리 => 구조 변경이나 확장 시에도 유연하게 대응 가능!
+
+## 3. 버그 대응 및 개선 사항
+### 3.1  자기 자신과 매칭되는 버그 수정
+* 매칭 대기자 목록에서 본인을 제외하지 않으면, 본인이 본인과 매칭되는 상황 발생 가능
+
+✅ 해결 방법
+* filteredUsers 리스트 생성 시, 자기 자신을 제외
+* 매칭 대상 3명을 subList()로 먼저 선택
+* 이후 본인을 따로 추가하여 총 4명 구성 => matchedDtos.add(user.toRedisUserDto())
+
+
+**⬇️ 1:1 매칭 ⬇️**
+
+<img width="773" alt="image" src="https://github.com/user-attachments/assets/97d7d31f-1773-4cbe-bb03-92c47866ee9b" />
+
+
+<br><br>
+
+**⬇️ 2:2 매칭 ⬇️**
+
+<img width="1019" alt="image" src="https://github.com/user-attachments/assets/1f959369-14f8-43d7-963d-993a119151a9" />
+
+
+
+
+### 3.2 2:2 매칭 시, 매칭 유저 수가 충분하지 않다고 뜸
+
+
+
 ---
 
-# W05: Nginx-SSL 설명 보충
+# ↩️ W05: Nginx-SSL 설명 보충
 
 ### 1. 도메인 구매 (가비아)
 - 가비아에서 원하는 도메인 **`hanmo.store`**를 구매합니다.
