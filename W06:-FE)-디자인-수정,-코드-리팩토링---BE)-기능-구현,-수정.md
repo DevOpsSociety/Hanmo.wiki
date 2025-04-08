@@ -173,8 +173,8 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 
 ### 3.2 [2:2 매칭] 매칭 유저 수가 충분하지 않다고 뜸
-<br>
 ✅ 해결 방법
+
 * filteredUsers.size() < 3 조건을 통해 대기 중인 유저가 3명 미만일 경우에 예외를 발생시키도록 함
 * 매칭을 시도하기 전에 충분한 유저가 존재하는지를 체크하여, 유저 수 부족으로 인한 예외 발생을 사전에 방지
 * 유저를 선택할 때 matchedDtos 리스트에 자기 자신을 먼저 추가
