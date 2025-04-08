@@ -67,15 +67,10 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 - 클라이언트 상태 관리는 `Zustand`, 서버 데이터 상태 관리는 `React-Query` 로 분리하여 관리
 
 ### 5.3 다른 페이지 퍼블리싱 시작
+- 매칭 중 페이지
 - 매칭 결과 페이지
-![image](https://github.com/user-attachments/assets/e4df2089-2cc6-4bd8-9b09-c04e39ba6e28)
-![스크린샷 2025-04-08 오후 8 48 54](https://github.com/user-attachments/assets/abf313b4-284a-44f8-a019-6be366d36269)
-
-좌측 12pro 우측 14pro max 기준
-휴대폰 크기 차이를 고려하여 반응형으로 퍼블리싱
-
 - 개발자에게 한마디 페이지
-
+- ?????
 
 ### 5.4 코드 주석 추가
 - 작성된 코드가 어떤 역할을 하는 코드인지 한눈에 알아볼 수 있도록 간략한 설명 주석 추가 예정
@@ -153,7 +148,7 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 * ✅ Entity와 비즈니스 로직의 결합을 최소화, 서비스 계층의 책임을 분리 => 구조 변경이나 확장 시에도 유연하게 대응 가능!
 
 ## 3. 버그 대응 및 개선 사항
-### 3.1  자기 자신과 매칭되는 버그 수정
+### 3.1  [1:1 매칭], [2:2 매칭] 자기 자신과 매칭되는 버그 수정
 * 매칭 대기자 목록에서 본인을 제외하지 않으면, 본인이 본인과 매칭되는 상황 발생 가능
 
 ✅ 해결 방법
@@ -164,19 +159,30 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 **⬇️ 1:1 매칭 ⬇️**
 
-<img width="773" alt="image" src="https://github.com/user-attachments/assets/97d7d31f-1773-4cbe-bb03-92c47866ee9b" />
+![image](https://github.com/user-attachments/assets/94b599a5-949a-436b-b4f9-e3ee9b8e5061)
+
 
 
 <br><br>
 
 **⬇️ 2:2 매칭 ⬇️**
 
-<img width="1019" alt="image" src="https://github.com/user-attachments/assets/1f959369-14f8-43d7-963d-993a119151a9" />
+![image](https://github.com/user-attachments/assets/49f88544-aa61-4e2a-ba85-00a51f4bc3d4)
 
 
 
 
-### 3.2 2:2 매칭 시, 매칭 유저 수가 충분하지 않다고 뜸
+### 3.2 [2:2 매칭] 매칭 유저 수가 충분하지 않다고 뜸
+<br>
+✅ 해결 방법
+* filteredUsers.size() < 3 조건을 통해 대기 중인 유저가 3명 미만일 경우에 예외를 발생시키도록 함
+* 매칭을 시도하기 전에 충분한 유저가 존재하는지를 체크하여, 유저 수 부족으로 인한 예외 발생을 사전에 방지
+* 유저를 선택할 때 matchedDtos 리스트에 자기 자신을 먼저 추가
+* 이후에 랜덤으로 3명의 유저를 선택하여 matchedDtos에 추가
+
+![image](https://github.com/user-attachments/assets/e55682a5-e721-41d8-8ac2-ca0bd1ae833a)
+
+
 
 
 
