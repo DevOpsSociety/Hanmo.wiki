@@ -51,7 +51,7 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 
 
-## 5. 다음 주까지 계획
+## 5. 앞으로 해야할 일
 
 ### 5.1 전역 상태 관리 라이브러리 교체?
 - `Redux` -> `Zustand`
