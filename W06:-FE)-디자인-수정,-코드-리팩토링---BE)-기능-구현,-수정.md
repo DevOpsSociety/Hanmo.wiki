@@ -67,10 +67,15 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 - 클라이언트 상태 관리는 `Zustand`, 서버 데이터 상태 관리는 `React-Query` 로 분리하여 관리
 
 ### 5.3 다른 페이지 퍼블리싱 시작
-- 매칭 중 페이지
 - 매칭 결과 페이지
+![image](https://github.com/user-attachments/assets/e4df2089-2cc6-4bd8-9b09-c04e39ba6e28)
+![스크린샷 2025-04-08 오후 8 48 54](https://github.com/user-attachments/assets/abf313b4-284a-44f8-a019-6be366d36269)
+
+좌측 12pro 우측 14pro max 기준
+휴대폰 크기 차이를 고려하여 반응형으로 퍼블리싱
+
 - 개발자에게 한마디 페이지
-- ?????
+
 
 ### 5.4 코드 주석 추가
 - 작성된 코드가 어떤 역할을 하는 코드인지 한눈에 알아볼 수 있도록 간략한 설명 주석 추가 예정
