@@ -151,6 +151,19 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 * 매칭 로직은 DTO(RedisUserDto)로 처리 (Redis 저장, 매칭 대기 등은 Entity에 종속되지 않게!)
 * ✅ Entity와 비즈니스 로직의 결합을 최소화, 서비스 계층의 책임을 분리 => 구조 변경이나 확장 시에도 유연하게 대응 가능!
 
+
+### 2.5 매칭 대기 유저 응답 방식 수정
+* 기존에는 1:1 또는 2:2 매칭 시, 매칭할 유저 수가 부족하면 400 Bad Request와 함께 "매칭할 유저 수가 충분하지 않습니다." 메시지를 응답함
+* 하지만 실제로는 DB에 Pending 상태로 매칭 요청이 정상적으로 저장됨
+* => DB에 요청이 정상적으로 저장되었음에도 프론트 측에서는 실패로 인식하게 됨!
+* ✅ 즉시 매칭이 불가능하더라도 요청 자체는 정상 처리되었기 때문에 200 OK로 응답
+
+
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/2e556198-4596-4f99-bb70-9568f10d3a43" />
+
+<img width="1002" alt="image" src="https://github.com/user-attachments/assets/132207fd-fbf4-461b-87de-526ba2e8e832" />
+
+
 ## 3. 버그 대응 및 개선 사항
 ### 3.1  [1:1 매칭], [2:2 매칭] 자기 자신과 매칭되는 버그 수정
 * 매칭 대기자 목록에서 본인을 제외하지 않으면, 본인이 본인과 매칭되는 상황 발생 가능
