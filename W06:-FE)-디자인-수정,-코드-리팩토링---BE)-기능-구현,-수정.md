@@ -3,7 +3,7 @@
 <img src="https://github.com/user-attachments/assets/fd80179f-b28d-402c-ae36-e0e52278ce57" width="90%"> 
 
 ## 프론트 임시 배포 주소
-* [프론트 vercel 주소](https://hanmo-front-git-lee-leegyeonghwans-projects.vercel.app/landing)
+* [프론트 vercel 주소](https://hanmo-front.vercel.app/landing)
 
 ## 백엔드 swagger 주소
 * [hanmo-swagger](https://hanmo.store/api/swagger-ui/index.html#/)
