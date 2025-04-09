@@ -175,8 +175,83 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/9fa2cbdb-53b4-4eee-8f74-65bff54db576" />
 
 
-## 3. 버그 대응 및 개선 사항
-### 3.1  [1:1 매칭], [2:2 매칭] 자기 자신과 매칭되는 버그 수정
+## 3. 매칭 기능 구현 완료
+
+### 🔐 공통: 토큰 검증
+
+- authValidate.validateTempToken(tempToken)을 통해 로그인 유저 인증
+    - 토큰이 유효하지 않으면 → TempTokenException 발생
+    - 유저가 존재하지 않으면 → NotFoundException 발생
+
+## ✅ 1:1 매칭 흐름
+
+### 1. waitingOneToOneMatching(RedisUserDto userDto)
+
+- Redis와 DB에 유저 상태를 `"PENDING"`으로 저장
+- 유저의 조건 검사:
+    - ❌ 이미 매칭된 경우 → `USER_ALREADY_MATCHED`
+    - ❌ 2:2 매칭 신청한 경우 → `MATCHING_TYPE_CONFLICT`
+    - ❌ 이미 매칭 대기 중인 경우 → `MATCHING_ALREADY_IN_PROGRESS`
+
+### 2. matchSameGenderOneToOne(String tempToken)
+
+- Redis에서 같은 성별 & 다른 학과 & 상태 `"PENDING"`인 유저를 필터링
+- 조건에 맞는 유저가 없으면 → 빈 매칭 응답 반환
+- 랜덤 유저 1명과 매칭
+- Redis 대기열에서 제거
+- 매칭 후 그룹 생성 및 상태 `"MATCHED"`로 변경
+    - ❌ DB에 해당 유저가 없으면 → `MATCHING_NOT_FOUND_EXCEPTION`
+    - ❌ 상대 유저가 이미 매칭된 상태면 → `USER_ALREADY_MATCHED`
+
+### 3. createOneToOneMatchingGroup(List<UserEntity> users)
+
+- MatchingGroup 생성 및 유저 상태/연결 저장
+- 매칭 결과 DTO로 반환
+
+## ✅ 2:2 매칭 흐름
+
+### 1. waitingTwoToTwoMatching(RedisUserDto userDto)
+
+- Redis와 DB에 유저 상태를 `"PENDING"`으로 저장
+- 유저의 조건 검사:
+    - ❌ 이미 매칭된 경우 → `USER_ALREADY_MATCHED`
+    - ❌ 1:1 매칭 신청한 경우 → `MATCHING_TYPE_CONFLICT`
+    - ❌ 이미 매칭 대기 중인 경우 → `MATCHING_ALREADY_IN_PROGRESS`
+
+### 2. matchOppositeGenderTwoToTwo(String tempToken)
+
+- Redis에서 상태 `"PENDING"`인 유저 중 필터링:
+    - 자기 제외
+    - 동성: 학과 관계 없음
+    - 이성: 다른 학과만 허용
+- 최소 3명이 없으면 → 빈 매칭 응답 반환
+- 자기 포함 4명 구성 → 랜덤하게 3명 선택
+- Redis 대기열에서 제거
+- 각 유저를 DB에서 조회하여 상태 `"MATCHED"`로 변경
+    - ❌ 유저가 존재하지 않으면 → `NotFoundException`
+    - ❌ 상태가 `PENDING`이 아니면 → `USER_ALREADY_MATCHED`
+
+### 3. createTwoToTwoMatchingGroup(List<UserEntity> users)
+
+- MatchingGroup 생성 및 저장
+- 유저 상태 업데이트
+- 매칭 결과 DTO로 반환\
+
+## 🔍 매칭 결과 조회
+
+### getMatchingResult(String tempToken)
+
+- 토큰으로 유저 인증 및 유저 조회
+- 해당 유저의 MatchingGroup이 없으면 → `NotFoundException`
+- 같은 그룹의 유저 정보를 리스트로 반환
+
+<img width="667" alt="image" src="https://github.com/user-attachments/assets/f3a0f4b7-04be-413b-a8a3-50bef00e8705" />
+
+
+
+
+## 4. 버그 대응 및 개선 사항
+### 4.1  [1:1 매칭], [2:2 매칭] 자기 자신과 매칭되는 버그 수정
 * 매칭 대기자 목록에서 본인을 제외하지 않으면, 본인이 본인과 매칭되는 상황 발생 가능
 
 ✅ 해결 방법
@@ -199,7 +274,7 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 
 
-### 3.2 [2:2 매칭] 매칭 유저 수가 충분하지 않다고 뜸
+### 4.2 [2:2 매칭] 매칭 유저 수가 충분하지 않다고 뜸
 ✅ 해결 방법
 
 * filteredUsers.size() < 3 조건을 통해 대기 중인 유저가 3명 미만일 경우에 예외를 발생시키도록 함
@@ -210,7 +285,7 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 ![image](https://github.com/user-attachments/assets/e55682a5-e721-41d8-8ac2-ca0bd1ae833a)
 
 
-## 4. 추후 개발 계획
+## 5. 추후 개발 계획
 * 채팅 기능 추가
 * 선호하는 상대 선택 옵션 (MBTI, 학과 등등)
 * 챗봇 추가 (학교 근처 맛집 추천, 대화 주제 추천 등)
