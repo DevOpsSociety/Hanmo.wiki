@@ -164,6 +164,14 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 <img width="1002" alt="image" src="https://github.com/user-attachments/assets/132207fd-fbf4-461b-87de-526ba2e8e832" />
 
 
+
+### 2.6 토큰 오류 수정
+* TempToken이 없을 때 매칭 시도 => 400 에러와 함께 유효하지 않은 토큰 메시지
+
+
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/9fa2cbdb-53b4-4eee-8f74-65bff54db576" />
+
+
 ## 3. 버그 대응 및 개선 사항
 ### 3.1  [1:1 매칭], [2:2 매칭] 자기 자신과 매칭되는 버그 수정
 * 매칭 대기자 목록에서 본인을 제외하지 않으면, 본인이 본인과 매칭되는 상황 발생 가능
