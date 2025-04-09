@@ -184,7 +184,7 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 **⬇️ 1:1 매칭 ⬇️**
 
-![image](https://github.com/user-attachments/assets/94b599a5-949a-436b-b4f9-e3ee9b8e5061)
+<img width="820" alt="image" src="https://github.com/user-attachments/assets/95265e0c-e283-486e-a6a6-136e74d924db" />
 
 
 
@@ -192,8 +192,7 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 
 **⬇️ 2:2 매칭 ⬇️**
 
-![image](https://github.com/user-attachments/assets/49f88544-aa61-4e2a-ba85-00a51f4bc3d4)
-
+<img width="797" alt="image" src="https://github.com/user-attachments/assets/ce2f3cb7-febe-4197-be0d-f151112f3213" />
 
 
 
