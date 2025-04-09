@@ -207,7 +207,12 @@ https://github.com/user-attachments/assets/4138beb5-c8ac-43ee-abcc-af46b0984b34
 ![image](https://github.com/user-attachments/assets/e55682a5-e721-41d8-8ac2-ca0bd1ae833a)
 
 
-
+## 4. 추후 개발 계획
+* 채팅 기능 추가
+* 선호하는 상대 선택 옵션 (MBTI, 학과 등등)
+* 챗봇 추가 (학교 근처 맛집 추천, 대화 주제 추천 등)
+* [예정] 사용자 신고 기능 구현
+* [예정] 어드민 페이지 개발
 
 
 ---
