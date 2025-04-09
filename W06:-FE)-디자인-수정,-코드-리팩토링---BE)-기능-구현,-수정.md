@@ -8,9 +8,8 @@
 ## 백엔드 swagger 주소
 * [hanmo-swagger](https://hanmo.store/api/swagger-ui/index.html#/)
 
-https://github.com/user-attachments/assets/33f38fa1-ace8-4125-be11-abcb34ce6563
-
 ## 웹/앱 작동 영상
+https://github.com/user-attachments/assets/33f38fa1-ace8-4125-be11-abcb34ce6563
 
 # FE) 6주차 활동 사항
 
