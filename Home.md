@@ -1,5 +1,4 @@
 # 프론트 레포지토리 주소
-* [프론트 레포 바로가기 프론트 레포지토리 주소
 * [프론트 레포 바로가기](https://github.com/DevOpsSociety/Hanmo-front)
 
 # 💁 조원
