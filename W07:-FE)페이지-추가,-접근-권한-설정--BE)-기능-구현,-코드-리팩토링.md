@@ -1,4 +1,19 @@
 # FE) 7주차 활동 사항
+## 1. 로그인 페이지 접근 제어
+* 로그인 된 사용자는 `/login` 경로로 접속 시, `/main` 페이지로 리다이렉션
+* localStorage 에 저장된 유저의 토큰 유효성 검사 후, 리다이렉션 진행
+
+![image](https://github.com/user-attachments/assets/341c3180-35f2-4f35-af8c-a3e4a029f47d)
+
+## 2. 회원 탈퇴 복원 페이지 추가
+* 탈퇴한 회원이 다시 회원가입 페이지에 접근할 시, 아래의 문구를 클릭
+* 복구 전용 api 를 이용하여 유저의 전화번호 인증을 통해 3일 이내 복원 가능
+
+![image](https://github.com/user-attachments/assets/0c852d2f-2578-43b4-9b3e-455fc692e9e3)
+
+
+
+
 
 
 # BE) 7주차 활동 사항
