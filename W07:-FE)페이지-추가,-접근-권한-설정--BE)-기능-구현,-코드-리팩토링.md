@@ -1,9 +1,15 @@
 # 7주차 WBS
 <img width="1483" alt="image" src="https://github.com/user-attachments/assets/b234a6bf-001d-4398-85d7-70c7bd7ab821" />
 
+## 영상
+
+https://github.com/user-attachments/assets/ee7e1f7c-f9a7-4f25-be5c-d9beb738f37f
+
 
 # FE) 7주차 활동 사항
 ## 1. 로그인 페이지 접근 제어
+
+
 * 로그인 된 사용자는 `/login` 경로로 접속 시, `/main` 페이지로 리다이렉션
 * localStorage 에 저장된 유저의 토큰 유효성 검사 후, 리다이렉션 진행
 
@@ -75,6 +81,12 @@
 <img width="636" alt="image" src="https://github.com/user-attachments/assets/c1bfbe76-0442-4cea-af2a-72c55843babe" />
 
 # 회원탈퇴, 복구
+
+## 영상
+
+https://github.com/user-attachments/assets/48815c46-0852-40c0-9d20-c03e2d971959
+
+
 ## 🔍 문제
 
 - 유저가 닉네임 변경 또는 기타 이유로 **탈퇴와 회원가입을 반복**할 수 있는 구조적 문제 존재
