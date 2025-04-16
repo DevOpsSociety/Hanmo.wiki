@@ -1,3 +1,7 @@
+# 7주차 WBS
+<img width="1483" alt="image" src="https://github.com/user-attachments/assets/b234a6bf-001d-4398-85d7-70c7bd7ab821" />
+
+
 # FE) 7주차 활동 사항
 ## 1. 로그인 페이지 접근 제어
 * 로그인 된 사용자는 `/login` 경로로 접속 시, `/main` 페이지로 리다이렉션
