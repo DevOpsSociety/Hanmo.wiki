@@ -5,6 +5,12 @@
 
 https://github.com/user-attachments/assets/ee7e1f7c-f9a7-4f25-be5c-d9beb738f37f
 
+https://github.com/user-attachments/assets/4c8fb960-7fc
+
+https://github.com/user-attachments/assets/376e002d-31e9-4337-b6e3-87b1226cdc4d
+
+c-4887-b4a1-7228f947e1c0
+
 
 # FE) 7주차 활동 사항
 ## 1. 로그인 페이지 접근 제어
