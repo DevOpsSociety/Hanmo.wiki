@@ -1,7 +1,16 @@
 # 7주차 WBS
 <img width="1483" alt="image" src="https://github.com/user-attachments/assets/b234a6bf-001d-4398-85d7-70c7bd7ab821" />
 
-# 매칭 기능 영상
+vercel : https://hanmo-front.vercel.app/landing
+
+# 매칭 
+기능 영상
+
+https://github.com/user-attachments/assets/883755bc-d272-4562-af2b-e98d728a3408
+
+https://github.com/user-attachments/assets/032f5de9-e363-42cb-91d7-4c0800030251
+
+
 
 **⬇️ 1:1 매칭 ⬇️**
 
