@@ -1,17 +1,17 @@
 # 7주차 WBS
 <img width="1483" alt="image" src="https://github.com/user-attachments/assets/b234a6bf-001d-4398-85d7-70c7bd7ab821" />
 
-## 영상
+# 매칭 기능 영상
 
-https://github.com/user-attachments/assets/ee7e1f7c-f9a7-4f25-be5c-d9beb738f37f
+**⬇️ 1:1 매칭 ⬇️**
 
 https://github.com/user-attachments/assets/815c8cea-aec7-46a8-b4ac-412e0edc3666
 
 
+**⬇️ 2:2 매칭 ⬇️**
 
 https://github.com/user-attachments/assets/376e002d-31e9-4337-b6e3-87b1226cdc4d
 
-c-4887-b4a1-7228f947e1c0
 
 
 # FE) 7주차 활동 사항
