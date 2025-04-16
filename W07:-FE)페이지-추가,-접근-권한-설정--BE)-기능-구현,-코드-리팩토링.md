@@ -34,9 +34,9 @@
 ## 6. 공통 헤더 레이아웃 수정
 * 헤더와 본문 콘텐츠가 겹치는 UI 문제 수정
 * 공통 레이아웃 상에서 헤더의 정렬 및 배치 방식 개선
-<img width="394" alt="헤더문제" src="https://github.com/user-attachments/assets/3b28795c-4a1d-4a0e-b31f-34cf3d133df9" />
-<img width="392" alt="10 25 17" src="https://github.com/user-attachments/assets/0882cbd0-9bfb-4bc4-b8d7-6fba520b615c" />
-<img width="391" alt="10 25 29" src="https://github.com/user-attachments/assets/df328c01-4317-4b33-9f6b-9e4fcc7c26f4" />
+<img width="250" alt="헤더문제" src="https://github.com/user-attachments/assets/3b28795c-4a1d-4a0e-b31f-34cf3d133df9" />
+<img width="250" alt="10 25 17" src="https://github.com/user-attachments/assets/0882cbd0-9bfb-4bc4-b8d7-6fba520b615c" />
+<img width="250" alt="10 25 29" src="https://github.com/user-attachments/assets/df328c01-4317-4b33-9f6b-9e4fcc7c26f4" />
 
 
 
