@@ -3,14 +3,7 @@
 
 vercel : https://hanmo-front.vercel.app/landing
 
-# 매칭 
-기능 영상
-
-https://github.com/user-attachments/assets/883755bc-d272-4562-af2b-e98d728a3408
-
-https://github.com/user-attachments/assets/032f5de9-e363-42cb-91d7-4c0800030251
-
-
+# 매칭 기능 영상
 
 **⬇️ 1:1 매칭 ⬇️**
 
