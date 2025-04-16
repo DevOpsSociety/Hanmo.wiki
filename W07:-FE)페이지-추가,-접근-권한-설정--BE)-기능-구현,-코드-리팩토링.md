@@ -11,7 +11,14 @@
 
 ![image](https://github.com/user-attachments/assets/0c852d2f-2578-43b4-9b3e-455fc692e9e3)
 
+## 3. 매칭 페이지 API 연동 데이터 렌더링 구현
+* 1:1 매칭 및 2:2 매칭 페이지에서 백엔드 API 연동
+* 응답받은 유저 데이터를 리스트 형태로 저장
+* 매칭된 유저들의 닉네임을 페이지에 표시하도록 렌더링 처리
 
+## 4.폰트 적용 방식 변경 (module.css → global.css)
+* 일부 페이지에서 첫 방문 시 폰트가 적용되지 않는 문제 발생
+* font-face 선언이 CSS module에서 제대로 작동하지 않는 이슈로 인해 global.css로 통합 적용
 
 
 
