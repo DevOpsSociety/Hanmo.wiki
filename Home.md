@@ -1,6 +1,8 @@
 # 프론트 레포지토리 주소
 * [프론트 레포 바로가기](https://github.com/DevOpsSociety/Hanmo-front)
 
+https://github.com/user-attachments/assets/1599a4ab-3f0f-4bcb-901b-e902e56fe40d
+
 # 💁 조원
 * Frontend: 유상진, 이경환
 * Backend: 김예람, 김태남, 박다혜, 박지훈
