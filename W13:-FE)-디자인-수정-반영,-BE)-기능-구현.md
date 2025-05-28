@@ -1,5 +1,6 @@
 # FE) 13주차 활동 사항
-## 변경된 디자인 수정 반영
+## 디자이너분과 협의 후 일부 페이지 디자인 수정 진행중
+## 변경된 디자인 수정 반영 완료
 
 ### 회원가입 페이지
 ![스크린샷 2025-05-27 135555](https://github.com/user-attachments/assets/8c5f8fd0-d284-4806-85a6-90019d99cff0)
@@ -17,9 +18,17 @@
 - 랜덤 별명 생성 페이지 총 2개
 - 기존 페이지 중 두 번째 페이지만 수정 완료
 - 첫 번째 페이지 약 90% 디자인 반영 중
-- 아직 dev 브렌치에 푸쉬 전
+- 아직 dev 브렌치 푸쉬 완료
 
-![스크린샷 2025-05-27 135633](https://github.com/user-attachments/assets/39fe5f5d-9949-4b62-9fb6-bb546b20c886)
+- nickname(첫번째 별명) 페이지 (반응형 구현 완료, ipone se, ipone 12 pro, ipone 14 pro max 순서)
+![image](https://github.com/user-attachments/assets/1976c34b-9c6d-4f52-a05b-ab1b453299f5)
+![image](https://github.com/user-attachments/assets/66be7f96-9198-4506-a7ab-c370a5583a95)
+![image](https://github.com/user-attachments/assets/9fb7604f-83b5-4869-a4b1-18abf2f9256c)
+
+- changeNickname 페이지 (ipone se, ipone 14 pro max 순서)
+![image](https://github.com/user-attachments/assets/301855d6-1b2d-4a14-a8e1-b2ac56a55c4a)
+![image](https://github.com/user-attachments/assets/bd91315a-f915-4827-a7b5-0227423b8b19)
+
 
 # BE) 13주차 활동 사항
 ## 기능 구현
