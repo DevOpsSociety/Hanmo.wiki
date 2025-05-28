@@ -20,5 +20,5 @@
 # BE) 13주차 활동 사항
 ## 기능 구현
 
-### 📩 매칭 성사 시, 메시지 전송
+### 매칭 성사 시, 메시지 전송
 <img width="850" alt="image" src="https://github.com/user-attachments/assets/e528b65c-c85f-42d9-ad98-53ceeb364451" />
