@@ -20,7 +20,7 @@
 - 첫 번째 페이지 약 90% 디자인 반영 중
 - 아직 dev 브렌치 푸쉬 완료
 
-- nickname(첫번째 별명) 페이지 (반응형 구현 완료, ipone se, ipone 12 pro, ipone 14 pro max 순서)
+- nickname(첫번째 별명) 페이지 (반응형 구현 완료, ipone 12 pro, ipone se, ipone 14 pro max 순서)
 <br />
 <img
   src="https://github.com/user-attachments/assets/1976c34b-9c6d-4f52-a05b-ab1b453299f5"
@@ -41,7 +41,7 @@
   alt="설명"
 />
 
-- changeNickname 페이지 (ipone se, ipone 14 pro max 순서)
+- changeNickname 페이지 (ipone 14 pro max,ipone se 순서)
 <br />
 <img
   src="https://github.com/user-attachments/assets/301855d6-1b2d-4a14-a8e1-b2ac56a55c4a"
