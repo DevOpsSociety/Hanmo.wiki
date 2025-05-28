@@ -21,14 +21,39 @@
 - 아직 dev 브렌치 푸쉬 완료
 
 - nickname(첫번째 별명) 페이지 (반응형 구현 완료, ipone se, ipone 12 pro, ipone 14 pro max 순서)
-![image](https://github.com/user-attachments/assets/1976c34b-9c6d-4f52-a05b-ab1b453299f5)
-![image](https://github.com/user-attachments/assets/66be7f96-9198-4506-a7ab-c370a5583a95)
-![image](https://github.com/user-attachments/assets/9fb7604f-83b5-4869-a4b1-18abf2f9256c)
+<br />
+<img
+  src="https://github.com/user-attachments/assets/1976c34b-9c6d-4f52-a05b-ab1b453299f5"
+  width="200"
+  style="width:auto;"
+  alt="설명"
+/>
+<img
+  src="https://github.com/user-attachments/assets/66be7f96-9198-4506-a7ab-c370a5583a95"
+  width="200"
+  style="width:auto;"
+  alt="설명"
+/>
+<img
+  src="https://github.com/user-attachments/assets/9fb7604f-83b5-4869-a4b1-18abf2f9256c"
+  width="200"
+  style="width:auto;"
+  alt="설명"
+/>
 
 - changeNickname 페이지 (ipone se, ipone 14 pro max 순서)
-![image](https://github.com/user-attachments/assets/301855d6-1b2d-4a14-a8e1-b2ac56a55c4a)
-![image](https://github.com/user-attachments/assets/bd91315a-f915-4827-a7b5-0227423b8b19)
-
+<br />
+<img
+  src="https://github.com/user-attachments/assets/301855d6-1b2d-4a14-a8e1-b2ac56a55c4a"
+  width="200"
+  style="width:auto;"
+  alt="iponese"
+/>
+<img
+  src="https://github.com/user-attachments/assets/bd91315a-f915-4827-a7b5-0227423b8b19"
+  width="200"
+  alt="ipone14promax"
+/>
 
 # BE) 13주차 활동 사항
 ## 기능 구현
