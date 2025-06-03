@@ -29,6 +29,12 @@
 
 ![image](https://github.com/user-attachments/assets/f75a98a9-bb0d-4dbf-bfdc-a9804b728a44)
 
+## 다음 주까지 계획
+- 신고 api, 채팅 페이지 서버 연동
+- 랜딩, 매칭 결과 페이지 디자인 수정
+
+
+
 
 # BE) 14주차 활동 사항
 
