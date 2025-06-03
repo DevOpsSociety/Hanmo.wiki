@@ -5,8 +5,19 @@
 - 페이지마다 신고 내용 작성 가능한 모달 컴포넌트 추가
 - 신고 내용 작성 후 제출 버튼 클릭 시,
 - 작성자 닉네임, 작성 내용, 신고 내용을 백엔드 측으로 전송
+- 페이지 별로 뒷 배경 색상이 다르게 보이는 현상 존재(추후 수정 예정)
 
 ![image](https://github.com/user-attachments/assets/86da39a0-f673-45ea-ab70-5413323956d4)
+![image](https://github.com/user-attachments/assets/cd1f9303-b530-4379-9aff-aa264ed46cf6)
+
+
+## 채팅 페이지 퍼블리싱 
+- 상단 헤더 부분에 채팅방 유효 시간 표기(최대 유효 시간 : 24시간)
+- 해당 페이지 입장 시, 스크롤 바가 자동으로 맨 아래로 이동
+
+
+![image](https://github.com/user-attachments/assets/cd1660d2-548f-4e05-b3a7-b65816b20b05)
+
 
 ## PWA 기능 추가
 - PWA(Progressive Web Apps) 
