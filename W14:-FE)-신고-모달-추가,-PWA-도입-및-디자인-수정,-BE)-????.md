@@ -1,3 +1,6 @@
+# 페이지 정리
+<img width="936" alt="image" src="https://github.com/user-attachments/assets/87e2a801-4da9-45f3-ae4c-36422f86f1be" />
+
 # FE) 14주차 활동 사항
 
 ## 신고 모달 컴포넌트 추가
@@ -37,6 +40,35 @@
 
 
 # BE) 14주차 활동 사항
+## 학번 선호 기능 구현
+* redis에 본인 학번 연도 4자리, 선호 학번 연도 4자리 저장
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/816a998e-bf9f-4790-bbc7-a9463658a2f9" />
 
+<br>
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/ce78ab98-3e87-43d9-b1b6-f669f19cc848" />
+
+<br>
+
+**✅ 매칭 상대 필터링 과정**
+1. 기본 필터(자기 자신 제외, 학과 및 성별 고려, 상태 PENDING) 
+2. MBTI 선호 필터
+3. 학번 선호 필터
+
+
+**➡️ 학번(연도) 단일 선호 필터 (filterByStudentYear)**
+
+* 사용자가 선택한 선호 학번(myPreferredStudentYear)을 기준으로, 학번 차이가 ±1 이내인 후보만 필터링
+* myPreferredStudentYear가 null이거나 2018보다 작으면 → “선호 없음”으로 간주 → 모든 후보 통과
+* 그 외에는 candidate.getStudentYear()를 꺼내서 (candidateYear >= myPreferred -1) && (candidateYear <= myPreferred +1)인 경우만 통과
+
+<br>
+
+**➡️ 학번 상호 선호 필터 (filterByMutualStudentYear)**
+
+* 상호로 학번 선호를 만족하는 후보만 남김
+* 1차 필터: filterByStudentYear(myPreferredStudentYear, candidates) → “내가 선호하는 학번 범위”에 들어오는 후보만 남김
+* 2차 필터: 남은 후보들 중에서, 각 후보가 가진 candidate.getPreferredStudentYear()를 꺼내서
+* 후보가 “선호 학번을 지정하지 않았다면(null)” → 통과
+* 후보가 지정한 학번(theirPreferredYear)이 null이 아니면, 내 학번(myStudentYear)이 (theirPreferredYear ±1 범위)에 들어오는지 검사 → 만족 시 통과
 
 
