@@ -1,4 +1,4 @@
-# 페이지 정리
+# 페이지 흐름 정리
 <img width="936" alt="image" src="https://github.com/user-attachments/assets/87e2a801-4da9-45f3-ae4c-36422f86f1be" />
 
 # FE) 14주차 활동 사항
