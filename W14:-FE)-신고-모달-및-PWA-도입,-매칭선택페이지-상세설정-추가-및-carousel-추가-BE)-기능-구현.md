@@ -88,4 +88,54 @@
 * 후보가 “선호 학번을 지정하지 않았다면(null)” → 통과
 * 후보가 지정한 학번(theirPreferredYear)이 null이 아니면, 내 학번(myStudentYear)이 (theirPreferredYear ±1 범위)에 들어오는지 검사 → 만족 시 통과
 
+### 채팅 구현
+
+* 백엔드 채팅 구현
+![image](https://github.com/user-attachments/assets/4a548942-bc2c-4d68-8098-f14a08f70731)
+
+## 한모 채팅 기능 정리
+
+- 매칭이 완료되면 **즉시 채팅방을 생성**한다.  
+- 채팅방은 **24 시간(1 일)** 동안만 유지된다.  
+- 그 기간 안에 사용자가 **외부 연락 수단(인스타·카톡 등)을 교환**하도록 유도한다.  
+
+---
+
+### 1. 전체 흐름
+1. **매칭 서비스**  
+   - `match()` 성공 시 `MatchEvent` 발행  
+2. **채팅 서비스**  
+   - `MatchEventListener`가 **ChatRoom** 생성 후 Redis에 TTL 24 h 저장  
+3. **클라이언트 접속**  
+   - `/ws-chat` WebSocket(STOMP) 연결  
+   - Handshake 단계에서 **JWT** 검증 → 방 참가 권한 확인  
+   - 구독: `/topic/room.{roomId}`  
+   - 송신: `/app/room.{roomId}`  
+4. **메시지 전송**  
+   - 서버가 Redis Pub/Sub에 발행  
+   - 모든 인스턴스가 수신 후 구독자에게 브로드캐스트  
+5. **만료 처리**  
+   - Redis TTL 만료 시 `keyevent@* :expired` 이벤트 발생  
+   - `RoomExpiredListener`가 종료 알림 전송 후 클라이언트 연결 종료 유도  
+   - 자정 크론으로 매칭 데이터 초기화  
+
+---
+
+### 2. 세부 설계 포인트
+- **1:1·2:2 구분**은 `memberIds` 길이로 판단  
+- **재접속**: TTL 내 방 존재 시 최근 N개 메시지 로드  
+- 24 h 한정 방이므로 **무한스크롤 미구현**  
+- 다중 인스턴스 간 **Redis Pub/Sub**로 메시지 동기화  
+- 예외  
+  - 방 없음 → `CHAT_ROOM_NOT_FOUND`  
+  - 권한 없음·기간 만료 → `CHAT_ROOM_EXPIRED`  
+
+---
+
+### 3. 구현 시 체크리스트
+- 매칭 로직이 **`roomId`(UUID)** 반환하도록 수정  
+- Redis 설정: `notify-keyspace-events Ex` 활성화  
+- WebSocket 메시지 크기 **4 KB 이하** 제한  
+- 모든 타임스탬프는 **서버 UTC** 기준 저장  
+- 종료 시간 표기  
 
