@@ -32,6 +32,24 @@
 
 ![image](https://github.com/user-attachments/assets/f75a98a9-bb0d-4dbf-bfdc-a9804b728a44)
 
+
+## 매칭선택 페이지 상세설정 추가 및 버튼 이미지 변경
+
+<img width="200" alt="스크린샷 2025-06-03 오후 9 54 23" src="https://github.com/user-attachments/assets/d9991e97-e742-4eae-bd3d-0bcd4f634e48" />
+
+<img width="200" alt="스크린샷 2025-06-03 오후 10 37 34" src="https://github.com/user-attachments/assets/a84718c7-c386-4e82-9cf5-6b7992207fce" />
+
+<img width="200" alt="스크린샷 2025-06-03 오후 10 37 51" src="https://github.com/user-attachments/assets/2fb6ed6a-1d19-467f-932a-2fe9263a0607" />
+
+<img width="200" alt="스크린샷 2025-06-03 오후 10 38 07" src="https://github.com/user-attachments/assets/6b8b03d6-4f27-4392-84e3-5136cfcb39f5" />
+
+
+## 메인페이지 광고용 carousel 추가 
+<img width="250" alt="스크린샷 2025-06-04 오전 10 30 50" src="https://github.com/user-attachments/assets/a8f97d83-0c7e-4250-b382-19e324f5cbfa" />
+
+
+<img width="250" alt="스크린샷 2025-06-04 오전 10 31 01" src="https://github.com/user-attachments/assets/19ba26bb-289f-4b76-bcee-b2b208c67588" />
+
 ## 다음 주까지 계획
 - 신고 api, 채팅 페이지 서버 연동
 - 랜딩, 매칭 결과 페이지 디자인 수정
