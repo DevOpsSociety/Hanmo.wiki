@@ -49,21 +49,20 @@
 
 <br>
 
-**✅ 매칭 상대 필터링 과정**
+### ✅ 매칭 상대 필터링 과정**
 1. 기본 필터(자기 자신 제외, 학과 및 성별 고려, 상태 PENDING) 
 2. MBTI 선호 필터
 3. 학번 선호 필터
 
 
-**➡️ 학번(연도) 단일 선호 필터 (filterByStudentYear)**
+### ➡️ 학번(연도) 단일 선호 필터 (filterByStudentYear)
 
 * 사용자가 선택한 선호 학번(myPreferredStudentYear)을 기준으로, 학번 차이가 ±1 이내인 후보만 필터링
 * myPreferredStudentYear가 null이거나 2018보다 작으면 → “선호 없음”으로 간주 → 모든 후보 통과
 * 그 외에는 candidate.getStudentYear()를 꺼내서 (candidateYear >= myPreferred -1) && (candidateYear <= myPreferred +1)인 경우만 통과
 
-<br>
 
-**➡️ 학번 상호 선호 필터 (filterByMutualStudentYear)**
+### ➡️ 학번 상호 선호 필터 (filterByMutualStudentYear)
 
 * 상호로 학번 선호를 만족하는 후보만 남김
 * 1차 필터: filterByStudentYear(myPreferredStudentYear, candidates) → “내가 선호하는 학번 범위”에 들어오는 후보만 남김
